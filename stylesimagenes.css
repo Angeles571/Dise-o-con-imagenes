@@ -1,0 +1,30 @@
+h1 {
+        text-align: center;
+        margin: 40px 0;
+        font-size: 2em;
+}
+
+.seccion {
+        width: 100%;
+        padding: 30px 0;
+}
+
+.amarillo {
+        background-color: #fff8cc;
+}
+
+.azul {
+        background-color: #d1ecf1;
+}
+
+.rojo {
+        background-color: #f8d7da;
+}
+
+.galeria {
+        display: flex;
+        justify-content:space-evenly;
+        gap: 5px;
+}
+
+
